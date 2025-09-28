@@ -13,4 +13,9 @@ router.post('/api/auth',registerValidationRulesLogin,validate,auth.auth.bind(aut
 router.post('/api/refresh',auth.refreshToken); 
 router.get('/api/user',auth.validateToken.bind(auth),auth.getUser)
 router.get('/d',auth.validateToken.bind(auth),auth.prueba);
+router.get('/test',(req,res)=>{
+    //CONSOLElOG
+    res.send('working')
+    
+})
 module.exports = router; 
